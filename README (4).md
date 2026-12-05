@@ -1,4 +1,4 @@
-<h1 align="center">[Your Name]</h1>
+<h1 align="center">Precious Ikem</h1>
 <p align="center">
   <b>Data Science & AI Engineering · Procurement Systems Engineering · Geoinformatics</b><br>
   Turning enterprise process data into statistical insight and AI-driven automation
